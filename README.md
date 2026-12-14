@@ -8,12 +8,24 @@ Cairo, Egypt · BBA in Business Intelligence (honors), ESLSCA Business School ·
 
 ### Featured projects
 
-| Project | What it does | Built with |
-|---|---|---|
-| **[Customer Churn & Revenue-at-Risk Toolkit](https://github.com/AliNegmm/customer-churn-toolkit)** | Predicts which customers will leave, puts a money figure on the revenue at risk, and backtests which retention campaign pays. On 7,043 telecom customers, targeting the riskiest 39% was worth **$134.5K net vs $18.8K** for contacting everyone. | Python · scikit-learn · SQL · Power BI |
-| **[Customer Value Toolkit: Cohorts, RFM & LTV](https://github.com/AliNegmm/customer-value-toolkit)** | Turns a raw transactions export into cohort retention, RFM segments, revenue concentration and lifetime value. On 1M retail order lines: **13% of customers bring 51% of revenue**, and a new customer is worth **£502 gross profit** in their first year. | Python · pandas · SQL · Power BI |
+Every project opens as a **live dashboard** from a link, and every one is a **reusable template**: swap in your own file and the numbers follow.
 
-Both are **reusable templates**: point a config file at a new dataset (or let `init` write it), run one command, and get a full report, CSV tables and Power BI-ready files. Each comes with tests, a SQL version of the metrics and an example on a second, completely different dataset.
+**Finance templates** · open in the browser, upload a CSV, nothing to install
+
+| Project | What it answers | Live |
+|---|---|---|
+| **[Company Valuation (DCF)](https://github.com/AliNegmm/company-valuation-dcf)** | What is a business worth? Free cash flow model with sliders, bear/base/bull cases, a sensitivity grid and a bridge to value per share. Demo: Fawry (EGX: FWRY) from reported figures and 2026 guidance. | [▶ Open](https://alinegmm.github.io/company-valuation-dcf/) |
+| **[Budget vs Actual (FP&A)](https://github.com/AliNegmm/budget-vs-actual)** | Where are we against budget, and why? Variances by month, department and line, a full-year outlook, and plain-English patterns that separate timing from real overspends. | [▶ Open](https://alinegmm.github.io/budget-vs-actual/) |
+| **[Sales Forecasting](https://github.com/AliNegmm/sales-forecasting)** | What will the next 12 months look like? Tests four methods on your own history, keeps the most accurate (**2.1% error vs 6.9%** for "same as last year" on US e-commerce sales) and adds a range. | [▶ Open](https://alinegmm.github.io/sales-forecasting/) |
+
+**Customer analytics toolkits** · Python pipelines that write a full report, SQL, Power BI files and a live dashboard
+
+| Project | What it answers | Live |
+|---|---|---|
+| **[Customer Churn & Revenue at Risk](https://github.com/AliNegmm/customer-churn-toolkit)** | Who is about to leave, and who is worth keeping? On 7,043 telecom customers, targeting the riskiest 39% was worth **$134.5K net vs $18.8K** for contacting everyone. | [▶ Open](https://alinegmm.github.io/customer-churn-toolkit/) |
+| **[Customer Value: Cohorts, RFM & LTV](https://github.com/AliNegmm/customer-value-toolkit)** | What is a customer worth? On 1M retail order lines: **13% of customers bring 51% of revenue**, and a new customer is worth **£502 gross profit** in their first year. | [▶ Open](https://alinegmm.github.io/customer-value-toolkit/) |
+
+All five have tests that run on every push, and each toolkit includes an example on a second, completely different dataset.
 
 ### What I work with
 
@@ -21,12 +33,13 @@ Both are **reusable templates**: point a config file at a new dataset (or let `i
 ![SQL](https://img.shields.io/badge/SQL-CTEs%20%C2%B7%20window%20functions-4479A1?logo=duckdb&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-DAX-F2C811)
 ![Excel](https://img.shields.io/badge/Excel-financial%20models-217346)
+![JavaScript](https://img.shields.io/badge/JavaScript-Chart.js%20dashboards-F7DF1E?logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-GitHub-181717?logo=github&logoColor=white)
 
 - **Customer analytics:** churn prediction, cohort retention, RFM segmentation, lifetime value, revenue concentration
-- **Finance:** three-statement models, scenario analysis, budgeting and variance analysis, NPV / IRR, unit economics (LTV:CAC, payback)
-- **Forecasting:** ARIMA / SARIMA and gradient-boosting models for time series
-- **Reporting:** Power BI dashboards and clear written reports that lead with the decision, not the method
+- **Finance:** DCF valuation, three-statement models, scenario analysis, budgeting and variance analysis, NPV / IRR, unit economics (LTV:CAC, payback)
+- **Forecasting:** exponential smoothing, seasonal regression, ARIMA / SARIMA and gradient-boosting models for time series, always tested against a simple baseline
+- **Reporting:** Power BI and web dashboards, and clear written reports that lead with the decision, not the method
 
 ### Highlights
 
